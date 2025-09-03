@@ -1,0 +1,26 @@
+flask==2.3.3
+openai==1.3.0
+schedule==1.2.0
+python-dotenv==1.0.0
+requests==2.31.0
+beautifulsoup4==4.12.2
+lxml==4.9.3
+
+# SMS Service Dependencies (install only what you need)
+# For Twilio (if using SMS_PROVIDER=twilio)
+twilio==8.10.0
+
+# For AWS SNS (if using SMS_PROVIDER=aws)
+boto3==1.34.0
+
+# For Vonage (if using SMS_PROVIDER=vonage)
+# No additional packages needed - uses requests
+
+# For TextBelt (if using SMS_PROVIDER=textbelt)
+# No additional packages needed - uses requests
+
+# For FREE Email-to-SMS (if using SMS_PROVIDER=free)
+# No additional packages needed - uses built-in smtplib
+
+# For production deployment
+gunicorn==21.2.0
